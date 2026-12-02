@@ -28,8 +28,8 @@ Why did I drop the Linux AppImage stage? Because **Arch Linux** users already ru
 4. Make it executable and run it:
 
 ```bash
-chmod +x BPackage.sh
-./BPackage.sh
+chmod +x bpackage.sh
+./bpackage.sh
 
 ```
 P.S: "build.sh" was the first name I have to it while coding, and wrote doc + readme with it. Just edited to the final name.
