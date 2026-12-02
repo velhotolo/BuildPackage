@@ -1,5 +1,3 @@
----
-
 ### 3. `DOCUMENTATION.md` — Ezergonal Technical Documentation
 
 ```markdown
@@ -61,12 +59,12 @@ top of `BPackage.sh`:
 
 | Path               | Managed By | Persistence | Description                                                                              |
 | :----------------- | :--------- | :---------- | :--------------------------------------------------------------------------------------- |
-| `dist/`            | `BPackage.sh` | Persistent  | Final distributable artifacts (`.love`, Windows `.zip`, macOS `.zip`).                   |
-| `.bpackage_cache/` | `BPackage.sh` | Persistent  | Downloaded LÖVE runtime `.zip` archives so repeat builds don't re-download every time.   |
-| `.bpackage_tmp/`   | `BPackage.sh` | Ephemeral   | Temporary extraction and assembly folder; automatically deleted at the end of every run. |
+| `dist/`            | `bpackage.sh` | Persistent  | Final distributable artifacts (`.love`, Windows `.zip`, macOS `.zip`).                   |
+| `.bpackage_cache/` | `bpackage.sh` | Persistent  | Downloaded LÖVE runtime `.zip` archives so repeat builds don't re-download every time.   |
+| `.bpackage_tmp/`   | `bpackage.sh` | Ephemeral   | Temporary extraction and assembly folder; automatically deleted at the end of every run. |
 
 To force fresh downloads of the LÖVE runtimes, delete `.bpackage_cache/` before
-running `./BPackage.sh`.
+running `./bpackage.sh`.
 
 ---
 
